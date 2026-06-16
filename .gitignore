@@ -1,0 +1,46 @@
+# Python byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Flask local config
+instance/
+.webassets-cache
+.env
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+non-venv/
+
+# Project caches
+cache.json
+
+# Operating System Files
+.DS_Store
+Thumbs.db
